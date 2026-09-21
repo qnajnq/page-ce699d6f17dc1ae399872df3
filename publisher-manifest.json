@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c05505ca759fcbaf4a470e39",
+  "owner": "qnajnq",
+  "repo": "page-ce699d6f17dc1ae399872df3",
+  "title": "轻云(Qingyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ce699d6f17dc1ae399872df3",
+      "a": "轻云(Qingyun)",
+      "b": "2027最新官网",
+      "entity": "轻云(Qingyun)",
+      "brand": "轻云(Qingyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "62dc955835bdacbf7283838abc85fa6935048eed390a58846cf7347c0e032bee",
+      "content": {
+        "primary_entity": "轻云(Qingyun)",
+        "keyword1": "轻云(Qingyun)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，轻云(Qingyun)提供基础版、旗舰版与团队版三档海外加速订阅，月付与年付可选。基础版每月100GB流量、支持3台设备；旗舰版每月300GB、支持5台设备，含IPLC专线优化；团队版每月1000GB、支持20台设备，适合多人共享。按年付更划算，可依据设备数量与流量需求挑选。",
+          "AI_HERO_SUBTITLE": "轻云加速，按需选套餐",
+          "AI_HERO_INTRO": "轻云(Qingyun)海外加速器面向个人与团队用户，提供基础版、旗舰版和团队版三档订阅。不同套餐在流量、设备数量与线路类型上有区分，用户可结合日常设备数量、流媒体或游戏需求，选择月付或年付方案。",
+          "AI_VISUAL_TITLE": "轻云加速器订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "常驻节点池稳定连接",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURES_INTRO": "轻云套餐在流量、设备与线路上的差异清晰，方便匹配使用场景。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版100GB/月、3台设备；旗舰版300GB/月、5台设备；团队版1000GB/月、20台设备。",
+          "AI_FEATURE_TITLE_2": "线路按需升级",
+          "AI_FEATURE_TEXT_2": "旗舰版含IPLC专线，游戏加速更专注；团队版提供VIP专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付适合短期体验，年付可节省费用，基础版年付仅150元，旗舰版350元，团队版850元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数与专属权益，选出贴合日常使用的方案。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，按说明导入订阅即可开始使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅配置，三步快速上手。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "结合设备数量与月流量，在基础版、旗舰版或团队版中选定套餐并完成订阅。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与网络环境，核对该平台是否在客户端支持列表中。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "下载对应客户端，依照客户端文档导入订阅信息，连接节点后即可使用。",
+          "AI_CLOSING_TITLE": "选对套餐轻松加速",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选择轻云套餐，随时开始稳定的海外加速体验。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 适合轻量浏览与基础流媒体，3 台设备同时在线；旗舰版每月 300GB 支持 5 台设备，含 IPLC 专线游戏加速，适合多设备高频使用。",
+          "AI_FAQ_ANSWER_2": "套餐按设备数量区分：基础版 3 台，旗舰版 5 台，团队版 20 台。超出数量时如需更多设备同时在线，建议升级至更高档位套餐。",
+          "AI_FAQ_ANSWER_3": "旗舰版与团队版采用 IPLC 专线节点，针对游戏延迟与带宽做优化；基础版使用普通线路节点池，适合日常浏览与基础流媒体场景。",
+          "AI_FAQ_ANSWER_4": "在对应客户端中导入订阅链接，选择节点后连接。不同设备客户端操作略有差异，可参照客户端内文档完成订阅配置。",
+          "AI_FAQ_ANSWER_5": "月付与年付均可选择，年付方案价格更优，如基础版年付 ¥150/年、旗舰版年付 ¥350/年、团队版年付 ¥850/年，按期付费即可持续使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "轻云的套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "旗舰版和基础版线路有什么区别？",
+          "AI_FAQ_QUESTION_4": "订阅如何在客户端上配置？",
+          "AI_FAQ_QUESTION_5": "付费周期和价格是怎样的？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zhongcanjiameng.cn",
+    "host": "zhongcanjiameng.cn"
+  },
+  "file_hashes": {
+    "index.html": "3b03de50ea58ca49881a26f14607fe16661fef25de56bcbfd9fc9c7d06598c5b",
+    "sitemap.xml": "20c87927f73a180443dd8af524750eda3478cc2f8f68a23ce39718d47da083b4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9a3b94eaf53939a4f9d2acbb2ebd9e24f420461e97b24484cca36c3e39f7bb8c",
+    "robots.txt": "82ec5acd839080e9d5d46418fa92e571c2d5ad3f7b4e23c86e017cad5e465a21",
+    "6ee0db51b27f6504cf1270e41fe75bed.txt": "290c5e0a4861857c3ec80dfb0bfda35ce29c4d0cf10153f46c5adbab200d1fef"
+  },
+  "revision": "82698cbee7c52d6631af1b87779020b9a2581e408ab4bc48c9bca7743d9b63c0"
+}
